@@ -1,4 +1,4 @@
-package com.malado.cat_api;
+package com.malado.catapi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
